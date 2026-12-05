@@ -1,0 +1,8 @@
+__pycache__/
+test-render*.mp4
+test-shot.png
+test-mid-effect.png
+test-transcript.json
+test-render-report.json
+test-project.motiq.json
+motiq-frames-*/
